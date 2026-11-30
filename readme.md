@@ -96,4 +96,16 @@ Durante esta semana aprendí a simplificar funciones booleanas utilizando mapas 
 En esta semana aprendí cómo funcionan y se diseñan los circuitos combinacionales. También trabajé con tablas de verdad, compuertas lógicas y circuitos sumadores, lo que me permitió relacionar los conocimientos aprendidos con aplicaciones prácticas.
 
 
+# 🤖 Declaración de uso de Inteligencia Artificial
+
+Para la elaboración de este cuaderno de apuntes se utilizó **ChatGPT como herramienta de apoyo basada en Inteligencia Artificial**, con el propósito de organizar, resumir y estructurar los contenidos correspondientes a la semana 5 de la asignatura Diseño de Circuitos.
+
+La IA ayudó a presentar las definiciones, fórmulas, tablas y ejemplos prácticos en un formato Markdown, facilitando su comprensión, estudio y consulta.
+
+El contenido fue elaborado tomando como referencia el sílabo de la asignatura. La herramienta se utilizó como apoyo académico y no como sustituto del aprendizaje, la investigación ni del criterio propio del estudiante.
+
+**Herramienta utilizada:** ChatGPT (OpenAI).
+
+**Finalidad:** Apoyo en la organización y elaboración de material académico.
+
 
